@@ -15,7 +15,7 @@ st.set_page_config(
 # -----------------------------
 # GEMINI API CONFIG
 # -----------------------------
-genai.configure(api_key="AIzaSyD7fEPOdzvBl5HBFrrto8UoVjzAxP7jh0k")
+genai.configure(api_key="AIzaSyBR8y8xSvxFVqWyS-Mq1v_Rur_d8l2Jp74")
 
 model = genai.GenerativeModel("gemini-2.5-flash-lite")
 
@@ -140,5 +140,6 @@ if uploaded_file:
             st.subheader("📈 Visualization")
 
             st.pyplot(fig)
+
 
         st.success("Insight generated successfully!")
